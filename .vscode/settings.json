@@ -1,0 +1,29 @@
+{
+  "sqltools.connections": [
+    {
+      "ssh": "Disabled",
+      "previewLimit": 50,
+      "server": "localhost",
+      "port": 5433,
+      "driver": "PostgreSQL",
+      "name": "localhost",
+      "group": "Schallplatten Integration",
+      "database": "schallplatten_integration_test",
+      "username": "schallplatten"
+    }
+  ],
+  "files.associations": {
+    "*.sql": "sql"
+  },
+  "mssql.intelliSense.enableIntelliSense": false,
+  "mssql.intelliSense.enableErrorChecking": false,
+  "sqltools.useNodeRuntime": true,
+  "sqltools.autoOpenSessionFiles": false,
+  "[sql]": {
+    "editor.defaultFormatter": "bradymholt.pgformatter"
+  },
+  "cSpell.words": [
+    "luxon",
+    "xyzzy"
+  ]
+}
